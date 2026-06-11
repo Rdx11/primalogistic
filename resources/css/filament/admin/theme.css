@@ -1,0 +1,125 @@
+@import '/vendor/filament/filament/resources/css/theme.css';
+
+@import 'tailwindcss';
+
+/* Custom Primalogi Theme */
+:root {
+    --primary: 37 99 235; /* #2563EB */
+}
+
+/* ===== FORM FULL WIDTH - ONLY FOR RESOURCE PAGES ===== */
+/* Target specific resource create/edit pages using body class or wrapper */
+body:has(.fi-resource-create-record) main,
+body:has(.fi-resource-edit-record) main {
+    max-width: none !important;
+}
+
+/* Override max-width for all resource form containers */
+.fi-resource-create-record,
+.fi-resource-edit-record {
+    max-width: 100% !important;
+}
+
+.fi-resource-create-record > div,
+.fi-resource-edit-record > div,
+.fi-resource-create-record form,
+.fi-resource-edit-record form {
+    max-width: 100% !important;
+}
+
+/* Target form sections and content */
+.fi-resource-create-record .fi-section,
+.fi-resource-edit-record .fi-section {
+    max-width: none !important;
+}
+
+.fi-resource-create-record .fi-section-content-ctn,
+.fi-resource-edit-record .fi-section-content-ctn {
+    max-width: none !important;
+}
+
+/* Specifically target the main wrapper inside resource pages */
+.fi-resource-create-record .fi-main,
+.fi-resource-edit-record .fi-main,
+.fi-resource-create-record .fi-simple-main,
+.fi-resource-edit-record .fi-simple-main {
+    max-width: 100% !important;
+}
+
+/* ===== PRIMALOGI BRAND LOGO - CONTEXT SPECIFIC ===== */
+
+/* Base container styling */
+.primalogi-brand-container {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+/* Base logo styling */
+.primalogi-logo {
+    object-fit: contain;
+    background: white;
+    transition: all 0.2s ease;
+}
+
+/* Base name styling - hidden by default */
+.primalogi-name {
+    display: none;
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: rgb(15 23 42);
+    white-space: nowrap;
+}
+
+.dark .primalogi-name {
+    color: rgb(248 250 252);
+}
+
+/* ===== SIDEBAR - Logo only, no text ===== */
+.fi-sidebar-header .primalogi-logo {
+    height: 2.5rem;
+    width: 2.5rem;
+    padding: 0.375rem;
+    border-radius: 0.5rem !important;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.fi-sidebar-header .primalogi-name {
+    display: none !important;
+}
+
+/* ===== TOPBAR/NAVBAR - Logo + Company name ===== */
+.fi-topbar .primalogi-logo,
+[class*="fi-topbar"] .primalogi-logo {
+    height: 2rem;
+    width: 2rem;
+    padding: 0.25rem;
+    border-radius: 0.5rem !important;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.08);
+}
+
+.fi-topbar .primalogi-name,
+[class*="fi-topbar"] .primalogi-name {
+    display: inline-block !important;
+}
+
+/* ===== LOGIN/AUTH PAGE - Large logo, no text ===== */
+.fi-simple-page .primalogi-brand-container,
+.fi-simple-layout .primalogi-brand-container {
+    justify-content: center;
+    margin-bottom: 1.5rem;
+}
+
+.fi-simple-page .primalogi-logo,
+.fi-simple-layout .primalogi-logo {
+    height: 4rem !important;
+    width: 4rem !important;
+    padding: 0.75rem;
+    border-radius: 0.75rem !important;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+}
+
+.fi-simple-page .primalogi-name,
+.fi-simple-layout .primalogi-name {
+    display: none !important;
+}
